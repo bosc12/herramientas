@@ -10,6 +10,7 @@ Ejecutables listos para usar en Windows (no requieren instalación ni permisos d
 | **Control de expedientes (DENPE)**<br>Carga la descarga del mainframe de cualquier departamento (o el libro «CUADRO FINAL - FONDO COMPLEMENTARIO 861»). Quién tiene cada expediente, tiempos y cuellos de botella. | [⬇ ControlExpedientes.exe](https://github.com/bosc12/herramientas/releases/download/ControlExpedientes-ultima/ControlExpedientes.exe) | [Versiones](https://github.com/bosc12/herramientas/releases?q=ControlExpedientes&expanded=true) |
 | **Calculadora de prestaciones e incrementos excesivos**<br>Reemplaza el libro 100152.xlsm. Requiere activación BOSG (la primera vez muestra el código de la PC para enviarlo por WhatsApp). | [⬇ RevisionIncrementos.exe](https://github.com/bosc12/herramientas/releases/download/CalculoPension-ultima/RevisionIncrementos.exe) | [Versiones](https://github.com/bosc12/herramientas/releases?q=CalculoPension&expanded=true) |
 | **Fe de Vida (tablets Android)**<br>App de captura de la fe de vida de jubilados y pensionados. Necesita el servidor Fe de Vida en la PC de campo. | [⬇ FeDeVida.apk](https://github.com/bosc12/herramientas/releases/download/FeDeVida-ultima/FeDeVida.apk) | [Versiones](https://github.com/bosc12/herramientas/releases?q=FeDeVida&expanded=true) |
+| **Inventario de expedientes (tablets Android)**<br>App para contar los expedientes en los puestos y anaqueles y compararlos con los cortes de Control de expedientes. Necesita el servidor del inventario en la PC maestra. Se actualiza sola. | [⬇ InventarioExpedientes.apk](https://github.com/bosc12/herramientas/releases/download/InventarioApp-ultima/InventarioExpedientes.apk) | [Versiones](https://github.com/bosc12/herramientas/releases?q=InventarioApp&expanded=true) |
 
 Los enlaces de **Descargar la última versión** no cambian: siempre bajan la versión más reciente.
 
@@ -23,6 +24,10 @@ Los enlaces de **Descargar la última versión** no cambian: siempre bajan la ve
 2. Ábralo desde la notificación de descarga o desde **Archivos → Descargas**.
 3. Android puede pedir permiso para **instalar apps de origen desconocido**: permítalo para el navegador o la app de archivos y vuelva atrás para instalar.
 4. Para actualizar, instale el APK nuevo encima del anterior: la vinculación con el servidor y los usuarios se conservan.
+
+## Inventario de expedientes en la tablet
+1. Desde la tablet, abra el enlace **⬇ InventarioExpedientes.apk**, descárguelo e instálelo (igual que Fe de Vida).
+2. En **Ajustes → Apps → Inventario**, active **Instalar apps desconocidas**. Con eso la app se actualiza sola desde aquí, sin reinstalar ni volver a vincular.
 
 ## Actualizar a una versión nueva (Windows)
 La *Calculadora de prestaciones* (desde la v2.9) avisa sola cuando hay una versión nueva y se actualiza con un clic: no hace falta seguir estos pasos.
